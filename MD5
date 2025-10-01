@@ -1,0 +1,9 @@
+3820a5dcd285b0a49a74ecd8753ae610 *DESCRIPTION
+2b791538d253bebf25bc6474cf2a9ba6 *NAMESPACE
+6eb9c55a6d6afc0af778927d4375a449 *R/ExtendedABSurvTDC.R
+f9157149fe6b607772f0547b65f989c5 *inst/extdata/data.RData
+e0d5057b554e46e6c5e3f738211eb866 *inst/extdata/data.csv
+efdc47c27f1bf4e2d5b01f040c146b3c *inst/extdata/data_test.rds
+586425ebe1a59cf377933fb80425c147 *man/DataPrep.Rd
+5faef4bcfa8604522eede5ec7098b06a *man/ExtendedABSurvTDC.Rd
+ad51273796c1cc05d77e0af342eb4650 *man/ExtendedCoxPred.Rd
